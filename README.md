@@ -6,6 +6,15 @@ A mobile-first candidate application and a desktop workspace for hiring teams. F
 ## Download
 Get the Windows x64 installation package from [Releases](https://github.com/arabamerix/IHP/releases).
 
+## New in 0.3.0
+- Add candidates directly from the Admin/HR dashboard, even if they have not submitted a form.
+- Save a profile and immediately schedule its interview in the calendar.
+- Record staff interview questions, answers, notes and optional scores with clear attribution.
+- Send a private completion link so the candidate can finish the same profile later while preserving calls and appointments.
+- Duplicate checks, concurrent-edit protection and improved date-picker behavior.
+
+[Download and release notes](https://github.com/arabamerix/IHP/releases/tag/v0.3.0)
+
 ## Features
 - One organization per installation; organization branding and privacy settings.
 - Mobile candidate forms, education, work history, requested salary and optional resume/photo uploads.
@@ -21,7 +30,7 @@ Windows x64, IIS, ASP.NET Core Hosting Bundle 10 and a valid TLS certificate are
 [User guide](docs/PROGRAM-README.en.md) · [Backup and restore](docs/UPGRADE-RESTORE.en.md) · [Troubleshooting](docs/TROUBLESHOOTING.en.md) · [Feature brochure](docs/IHP-Features.en.pdf)
 
 ## Release status
-Version 0.2.4 build 1 is an early release. Generic clean Windows installation and independent full restore have not been tested end-to-end. Use a separate test environment before accepting real applications. Localization beyond English/Persian is partial. No SMS/email automation, MFA, resume extraction or malware scanning is included.
+Version 0.3.0 build 1 is an early release. Generic clean Windows installation and independent full restore have not been tested end-to-end. Use a separate test environment before accepting real applications. Localization beyond English/Persian is partial. No SMS/email automation, MFA, resume extraction or malware scanning is included.
 
 ## Feedback
 Use GitHub Issues for reproducible bugs. Never post candidate data, passwords, databases, session cookies or private backups.
